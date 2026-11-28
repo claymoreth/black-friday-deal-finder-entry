@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEALPULSE — Find the Deal. Trust the Price.</title>
+<meta name="description" content="DEALPULSE is a verified Black Friday &amp; Cyber Monday deal finder. 38 real deals, each with its store link, sale price, usual price, check time and a trust score.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%23c8f542'/><path d='M27 6L14 27h8l-2 15 14-22h-8z' fill='%23121417'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#/"><span class="brand-mark" id="brand-mark"></span>DEALPULSE</a>
+  <nav>
+    <a href="#/">Home</a>
+    <a href="#/deals">All Deals</a>
+    <a href="#/top">Top Deals</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>
+  <p><b>How DEALPULSE verifies a deal.</b> Each price was read on Nov 28, 2026 from a real store listing or a named price roundup, and each card shows exactly when it was checked and where the price was read. “Usual price” is the retailer's stated list price unless the note says otherwise — never a made-up anchor. One deal (Ninja Crispi, Walmart) could not be re-confirmed live, so it is labelled CHECK PRICE instead of TRUE DEAL.</p>
+  <p>Static snapshot — prices are not live. Store links open the retailer in a new tab. DEALPULSE is an independent deal finder, not affiliated with Amazon, Best Buy, Walmart or Newegg.</p>
+</footer>
+<script type="module">
+  // The bolt mark is drawn here (same drawing as icons.js LOGO) so the header
+  // shows before the app module renders.
+  import { LOGO } from "./icons.js";
+  document.getElementById("brand-mark").innerHTML = LOGO;
+</script>
+</body>
+</html>
